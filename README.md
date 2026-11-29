@@ -21,6 +21,8 @@ système d'exploitation :
 
 Groupe de TP : TPF, section 1
 
+**Documents :** le rapport du projet est dans [`rapport.pdf`](rapport.pdf).
+
 ## Fonctionnalités
 
 | Module | Contenu |
