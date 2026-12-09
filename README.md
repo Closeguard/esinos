@@ -21,7 +21,11 @@ système d'exploitation :
 
 Groupe de TP : TPF, section 1
 
-**Documents :** le rapport du projet est dans [`rapport.pdf`](rapport.pdf).
+**Livrables :**
+
+- [`rapport.pdf`](rapport.pdf) : le rapport du projet ;
+- [`demo.mp4`](demo.mp4) : la vidéo de démonstration (7 minutes) ;
+- [`code/`](code) : le code source et les tests.
 
 ## Fonctionnalités
 
@@ -34,7 +38,7 @@ Groupe de TP : TPF, section 1
 
 ## Ce qu'il faut pour l'exécuter
 
-Python 3.8 ou plus récent (testé avec Python 3.11, 3.12 et 3.13). **Aucune bibliothèque à installer.**
+Python 3.8 ou plus récent. **Aucune bibliothèque à installer.** Le programme a été utilisé sous macOS, Windows et Linux (Python 3.11 à 3.13).
 
 Vérifier sa version :
 
@@ -131,7 +135,7 @@ code/
   ordonnanceur/            modeles, algorithmes, statistiques, affichage, menu
   memoire/                 pagination, remplacement, tlb, affichage, menu
   fichiers/                disque, systeme_fichiers, affichage, menu
-  tests/                   un fichier de tests par module + test_integration
+  tests/                   tests de chaque module (30 + 30 + 23) et du programme entier (8)
 docs/
   MODULE1_ORDONNANCEUR.md  guide pas à pas de l'ordonnanceur
   MODULE2_MEMOIRE.md       guide pas à pas du gestionnaire mémoire
