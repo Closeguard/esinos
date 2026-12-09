@@ -29,11 +29,11 @@ Groupe de TP : TPF, section 1
 
 ## Vidéo de démonstration
 
-[`demo.mp4`](demo.mp4) (7 minutes) montre le programme en fonctionnement, module par module :
+[`demo.mp4`](demo.mp4) (7 minutes) montre le programme en fonctionnement sous Windows, module par module :
 
-1. **Ordonnanceur** : les algorithmes FCFS, SJF, Round Robin et Priority, avec leurs diagrammes de Gantt, les temps d'attente et de séjour, et l'utilisation du CPU.
-2. **Gestionnaire mémoire** : le remplacement de pages FIFO en mode pas à pas, puis LRU et Optimal ; la traduction d'une adresse logique en adresse physique, avec un défaut de page.
-3. **Système de fichiers** : le formatage du disque, la création, la lecture et la suppression d'un fichier, la table des inodes et la carte des blocs.
+1. **Ordonnanceur** : FCFS, SJF, Round Robin (quantum 2) et Priority, avec leurs diagrammes de Gantt, les temps d'attente et de séjour, l'utilisation du CPU, puis la comparaison des quatre algorithmes.
+2. **Gestionnaire mémoire** : le remplacement de pages FIFO en mode pas à pas, puis LRU, Optimal et leur comparaison ; la traduction d'une adresse logique en adresse physique, puis un défaut de page.
+3. **Système de fichiers** : la création d'un fichier, sa lecture, la table des inodes, la carte des blocs, puis la suppression du fichier.
 
 ## Fonctionnalités
 
