@@ -27,6 +27,14 @@ Groupe de TP : TPF, section 1
 - [`demo.mp4`](demo.mp4) : la vidéo de démonstration (7 minutes) ;
 - [`code/`](code) : le code source et les tests.
 
+## Vidéo de démonstration
+
+[`demo.mp4`](demo.mp4) (7 minutes) montre le programme en fonctionnement, module par module :
+
+1. **Ordonnanceur** : les algorithmes FCFS, SJF, Round Robin et Priority, avec leurs diagrammes de Gantt, les temps d'attente et de séjour, et l'utilisation du CPU.
+2. **Gestionnaire mémoire** : le remplacement de pages FIFO en mode pas à pas, puis LRU et Optimal ; la traduction d'une adresse logique en adresse physique, avec un défaut de page.
+3. **Système de fichiers** : le formatage du disque, la création, la lecture et la suppression d'un fichier, la table des inodes et la carte des blocs.
+
 ## Fonctionnalités
 
 | Module | Contenu |
